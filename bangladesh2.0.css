@@ -10,6 +10,7 @@ nav{
     max-width: 1600px;
     max-height: 100px;
     background-color: #f5f5f5;
+    margin: 0 auto;
 }
 .logo{
     font-size: 32px;
@@ -17,7 +18,7 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 24px 120px;
+    padding: 24px 160px;
 }
 .logo .btn{
     font-size: 18px;
